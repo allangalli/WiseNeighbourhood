@@ -23,7 +23,7 @@ from streamlit_utils.ui_creator import display_ui_from_response
 
 # Page configuration
 st.set_page_config(
-    page_title="TPS Safety Management Planner",
+    page_title="SixSafety",
     page_icon="👮‍♀️",
     layout="wide",
     initial_sidebar_state="expanded")
