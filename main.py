@@ -14,12 +14,12 @@ import seaborn as sns
 import streamlit as st
 from langchain_core.messages import AIMessage, HumanMessage
 
-from llm_utils.conversation import Conversation
-from llm_utils.maps import neighbourhood_select
-from llm_utils.prompt_assembly import prompt_assembly
-from llm_utils.stream_handler import StreamUntilSpecialTokenHandler
-from streamlit_utils.initialization import initialize_session
-from streamlit_utils.ui_creator import display_ui_from_response
+from src.llm_utils.conversation import Conversation
+from src.llm_utils.maps import neighbourhood_select
+from src.llm_utils.prompt_assembly import prompt_assembly
+from src.llm_utils.stream_handler import StreamUntilSpecialTokenHandler
+from src.streamlit_utils.initialization import initialize_session
+from src.streamlit_utils.ui_creator import display_ui_from_response
 
 # Page configuration
 st.set_page_config(
@@ -159,12 +159,12 @@ def get_conversation() -> Optional[Conversation]:
     return st.session_state.get("conversation", None)
 
 def neighbourhoods():
-    nb = './Assets/Safety Risks by Neighbourhood & Offence.csv'
+    nb = './assets/data/Safety Risks by Neighbourhood & Offence.csv'
     regions = pd.read_csv(nb)
     return regions['Neighbourhood']
 
 def get_offence_risk(region):
-    nb = './Assets/Safety Risks by Neighbourhood & Offence.csv'
+    nb = './assets/data/Safety Risks by Neighbourhood & Offence.csv'
     
     # Read the CSV file into a DataFrame
     df = pd.read_csv(nb)
@@ -316,7 +316,7 @@ def main():
     with col[1]:
         left_co, cent_co,last_co = st.columns((1.5, 20, 2))
         with cent_co:
-            st.image("Logo_White_Circular.png", width=200)
+            st.image("assets/logos/Logo_White_Circular.png", width=200)
 
         st.markdown("<h1 style='display: flex; text-align: center;'>SixSafety - Your Neighbourhood Safety Advisor</h1>", unsafe_allow_html=True)
         # Welcome message

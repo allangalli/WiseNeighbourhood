@@ -1,7 +1,7 @@
 """Initialization of the session state and models."""
 import streamlit as st
 
-from llm_utils.conversation import Conversation
+from src.llm_utils.conversation import Conversation
 
 
 def get_api_key(provider):

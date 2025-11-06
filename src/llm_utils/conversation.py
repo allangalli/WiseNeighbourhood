@@ -6,7 +6,7 @@ from langchain_core.messages import HumanMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_openai import ChatOpenAI
 
-from llm_utils.agents import ConversationalAgent, UIAgent
+from src.llm_utils.agents import ConversationalAgent, UIAgent
 
 
 class Conversation:

@@ -1,0 +1,18 @@
+# Screenshot Placeholders
+
+This directory is reserved for application screenshots to be used in the README.
+
+## Expected Screenshots:
+
+1. `home-screen.png` - Main landing page with neighbourhood selector
+2. `survey-interaction.png` - AI asking contextual questions with dynamic form elements
+3. `neighbourhood-selection.png` - Dropdown showing Toronto neighbourhoods
+4. `plan-generation.png` - Progress bar showing plan generation
+5. `safety-plan.png` - Displayed personalized safety recommendations
+
+## Guidelines:
+
+- Use PNG format for best quality
+- Recommended resolution: 1920x1080 or higher
+- Capture full browser window or relevant UI sections
+- Ensure no sensitive data is visible in screenshots
